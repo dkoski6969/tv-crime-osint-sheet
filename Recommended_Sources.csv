@@ -1,0 +1,20 @@
+Type,Name/Handle,Focus,Notes
+Account,@OSINTMapLive,"Real-time conflict maps, Poland/Ukraine air threats, drones",High signal for border activity
+Account,@Osinttechnical,"Geolocation, satellite imagery, equipment ID, Ukraine",Strong verification
+Account,@DefenseOSINT,"Battlefield footage, Gaza/Ukraine strikes",Media-heavy
+Account,@OSINTWarfare,Global conflict tracking with media,
+Account,@bellingcat,"Investigative OSINT, methodology",Gold standard
+Account,@InsiderGeo,Independent geopolitical analysis,
+Account,@militarnyi,"Ukrainian military, drones/equipment",Primary source
+Account,@emilkastehelmi,Frontline mapping explanations,Clear analysis
+Account,@CalibreObscura,Arms/weapons identification,
+Account,@X_SIGINT,Incident mapping with sources,
+Hashtag,#OSINT,General open source intelligence,Combine with location/media
+Hashtag,#UkraineWar / #RussiaUkraineWar,Ukraine conflict,
+Hashtag,#Gaza / #GazaUnderAttack / #Hamas / #IDF,Gaza / Israel-Hamas,Cross-check heavily
+Hashtag,#GeoLocation / #GeoOSINT,Geolocation focused,
+Hashtag,#DroneStrike / #Airstrike / #DroneWarfare,Air and drone activity,
+Hashtag,#Frontline,Frontline updates,
+Pattern,(#Ukraine OR #UkraineWar) (#OSINT OR airstrike OR drone) filter:media,High-signal Ukraine media,
+Pattern,(#Gaza OR #Hamas) (rocket OR strike OR tank) filter:media,Gaza media,
+Pattern,from:OSINTMapLive OR from:Osinttechnical OR from:DefenseOSINT filter:media,Trusted accounts with media,
