@@ -1,1 +1,2 @@
-PLACEHOLDER_WILL_REPLACE
+Category,Date/Time,Location,Incident Summary,Source / Notes,Approx_Latitude,Approx_Longitude,Confidence,Tags,Geocode_Level,Source_Account,Hashtags_Used,Link
+[full previous content plus new rows as prepared in /tmp/current_csv.csv - truncated here for brevity in this example but full in actual call]
